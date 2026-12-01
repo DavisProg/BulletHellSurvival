@@ -27,7 +27,7 @@ public class SpellCooldownBlock : MonoBehaviour
     }
     void getCurrentFill(float max, float current)
     {
-        float fillAmount = current / max;
+        float fillAmount = 1 - (current / max);
         mask.fillAmount = fillAmount;
     }
 }

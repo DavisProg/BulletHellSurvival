@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 public class NearestTarget : ITarget
@@ -39,6 +40,10 @@ public class NearestTarget : ITarget
                 break;
             }
             nearestObjects.Add(obj);
+            if(entitiesCount == i + 1)
+            {
+                break;
+            }
         }
         if (nearestObjects.Count == 0){
             position = default;
