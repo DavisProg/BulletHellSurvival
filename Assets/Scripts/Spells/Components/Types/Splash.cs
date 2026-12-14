@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using UnityEngine;
 
 public class Splash : MonoBehaviour
@@ -25,8 +26,14 @@ public class Splash : MonoBehaviour
         
         gameObject.transform.localScale = new Vector3(size, size, 1f);
         if(!animated){
-            col.enabled = true;
+            ActivateCollider();
+            StartCoroutine(DestroyDelay());
         }
+    }
+    IEnumerator DestroyDelay()
+    {
+        yield return new WaitForSeconds(0.1f);
+        DestroySplash();
     }
 
     void OnTriggerEnter2D(Collider2D collision){

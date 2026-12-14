@@ -48,8 +48,14 @@ public class Projectile : MonoBehaviour
         {
             SoundFXManager.instance.playSoundEffect(soundFX, transform, volume, pitch);
         }
+        if(transform.Find("EmissionParticles") != null)
+        {
+            Debug.Log("Found EmissionParticles");
+            transform.Find("EmissionParticles").GetComponent<ParticleSystem>().Play();
+        }
+
     }
-    public void Init(Vector2 target, Transform caster, float speed, int pierce, float size, float maxLifeTime, IEffect[] effects, bool colliderDelay = false)
+    public void Init(Vector2 target, Transform caster, float speed, int pierce, float size, float maxLifeTime, IEffect[] effects, bool colliderDelay = false, bool rotate = true)
     {
         this.speed = speed;
         this.pierce = pierce;
@@ -60,8 +66,11 @@ public class Projectile : MonoBehaviour
         direction = (target - playerLocation).normalized;
 
         gameObject.transform.localScale = new Vector3(size, size, 1f);
-        float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg - 90;
-        rb.rotation = angle;
+        if (rotate)
+        {
+            float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg - 90;
+            rb.rotation = angle;
+        }
         col.enabled = true;
         if (!colliderDelay)
         {

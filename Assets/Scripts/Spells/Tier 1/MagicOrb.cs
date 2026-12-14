@@ -26,7 +26,7 @@ public class MagicOrb : BaseSpell
             size,
             projectileLifeTime,
             new DamageEffect(damage, this)
-        );
+        ).SetRotation();
     }
     public override void firstPathEnable()
     {

@@ -37,7 +37,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 2.397, z: 0}
 --- !u!212 &8094384700965874032
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -94,6 +94,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!61 &2436989853858868682
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -153,6 +154,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Projectile
   immunityTime: 0.1
+  soundFX:
+  - {fileID: 8300000, guid: 161580b2e4ff85d4f8339272f9648fdd, type: 3}
+  - {fileID: 8300000, guid: 992ff6a614b65e24aae5cbd0b8aa6f2e, type: 3}
+  - {fileID: 8300000, guid: f0982e653d172654e8f905cd82db4e91, type: 3}
+  pitch: 1
+  volume: 1
 --- !u!50 &3855038920249418081
 Rigidbody2D:
   serializedVersion: 5
