@@ -14,9 +14,10 @@ public class SlowEffect : IEffect
     IEnumerator Slow(Enemy enemy)
     {
         float resultDifference = enemy.maxSpeed * reducePercentage;
-        if(enemy.speed - resultDifference < 0)
+        if(enemy.speed - resultDifference <= 0)
         {
             enemy.speed = 0;
+            enemy.gameObject.GetComponent<StatusController>().StartCoroutine(enemy.gameObject.GetComponent<StatusController>().Freeze(duration));
         }
         else
         {

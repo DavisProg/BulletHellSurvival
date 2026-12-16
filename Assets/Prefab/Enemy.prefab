@@ -27,7 +27,7 @@ Transform:
   m_GameObject: {fileID: 5712733048763848011}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.31, z: 0}
+  m_LocalPosition: {x: 0, y: -0.16, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2426,6 +2426,7 @@ GameObject:
   - component: {fileID: 1333276860537717586}
   - component: {fileID: 6250141819904687714}
   - component: {fileID: -7013731448179376187}
+  - component: {fileID: -6304991667874307463}
   m_Layer: 3
   m_Name: Enemy
   m_TagString: Enemy
@@ -2543,17 +2544,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.035196543, y: 0.29117122}
+  m_Offset: {x: 0.03519678, y: -0.18486671}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.4615385, y: -0.125}
+    pivot: {x: 0.4615385, y: 0.875}
     oldSize: {x: 0.8125, y: 0.5}
     newSize: {x: 0.8125, y: 0.5}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.67262316, y: 0.39079905}
+  m_Size: {x: 0.85318947, y: 0.52212}
   m_EdgeRadius: 0
 --- !u!50 &2232642130733925030
 Rigidbody2D:
@@ -2689,3 +2690,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5e4f24987c3540f4babd8e9a9b188a6f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DamageAnimationController
+--- !u!114 &-6304991667874307463
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7906689853839711279}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c8aae9675a700d4bb28d086b11691c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StatusController
+  freezeObj: {fileID: 8513491113837257460, guid: e208df3831a4b634cac59130eed2e0dd, type: 3}

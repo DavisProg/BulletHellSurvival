@@ -12227,7 +12227,7 @@ TilemapRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 93a32a7f74252874491f3f9c13e6b5a0, type: 2}
+  - {fileID: 2100000, guid: 7f208e7c0a22bb34689ed79fa2043a59, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -176281,6 +176281,63 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1569268078}
   m_CullTransparentMesh: 1
+--- !u!1001 &1579698277
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2260954164681536552, guid: e208df3831a4b634cac59130eed2e0dd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 23.298733
+      objectReference: {fileID: 0}
+    - target: {fileID: 2260954164681536552, guid: e208df3831a4b634cac59130eed2e0dd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.5919242
+      objectReference: {fileID: 0}
+    - target: {fileID: 2260954164681536552, guid: e208df3831a4b634cac59130eed2e0dd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2260954164681536552, guid: e208df3831a4b634cac59130eed2e0dd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2260954164681536552, guid: e208df3831a4b634cac59130eed2e0dd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2260954164681536552, guid: e208df3831a4b634cac59130eed2e0dd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2260954164681536552, guid: e208df3831a4b634cac59130eed2e0dd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2260954164681536552, guid: e208df3831a4b634cac59130eed2e0dd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2260954164681536552, guid: e208df3831a4b634cac59130eed2e0dd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2260954164681536552, guid: e208df3831a4b634cac59130eed2e0dd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8513491113837257460, guid: e208df3831a4b634cac59130eed2e0dd, type: 3}
+      propertyPath: m_Name
+      value: Ice
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e208df3831a4b634cac59130eed2e0dd, type: 3}
 --- !u!1 &1591639857
 GameObject:
   m_ObjectHideFlags: 0
@@ -177591,7 +177648,7 @@ Transform:
   m_GameObject: {fileID: 1725769599}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10.77, y: -2.35, z: 0}
+  m_LocalPosition: {x: 0, y: -2.35, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -178183,9 +178240,9 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 8
   damage: 2
-  height: 30
-  width: 1
-  duration: 0.5
+  height: 75
+  width: 0.25
+  duration: 0.6
   amount: 1
 --- !u!114 &1725769618
 MonoBehaviour:
@@ -178498,13 +178555,13 @@ MonoBehaviour:
   secondPathName: Deep Freeze
   secondPathDescription: Increase the duration of freeze by 10 seconds
   addToSpellsKnown: 1
-  beamPrefab: {fileID: 8301100496807205825, guid: 8d9f5c0f3c2cdd041abf3d69ba6ccf4a, type: 3}
+  beamPrefab: {fileID: 8301100496807205825, guid: 303e2f250e32da5488d8ae446509e9a2, type: 3}
   enemyLayer:
     serializedVersion: 2
     m_Bits: 8
   damage: 5
   height: 15
-  width: 5
+  width: 2
   duration: 1
   slowDuration: 5
   amount: 1
@@ -181898,3 +181955,4 @@ SceneRoots:
   - {fileID: 519420032}
   - {fileID: 843936668}
   - {fileID: 302378273}
+  - {fileID: 1579698277}
