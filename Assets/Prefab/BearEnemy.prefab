@@ -235,7 +235,11 @@ MonoBehaviour:
   separationDistance: 0.4
   separationStrength: 0.4
   seperationWeight: 0.3
-  xp: {fileID: 9199239139621321797, guid: 235a39f34490f93489bbfee4179efdec, type: 3}
+  xpList:
+  - pickupObj: {fileID: 9199239139621321797, guid: 7bd2b69159f7b94478e5c479aede0683, type: 3}
+    maxNum: 75
+  - pickupObj: {fileID: 9199239139621321797, guid: 235a39f34490f93489bbfee4179efdec, type: 3}
+    maxNum: 100
   health: 15
   damageDisplay: {fileID: 8265365144937469105, guid: a66e068043699004a96347d9e6196e48, type: 3}
   isRegisteredForDeath: 0
@@ -292,7 +296,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2c8aae9675a700d4bb28d086b11691c0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StatusController
-  freezeObj: {fileID: 8513491113837257460, guid: e208df3831a4b634cac59130eed2e0dd, type: 3}
+  freezeObj: {fileID: 8513491113837257460, guid: 8343665fae2176147833eb42d49c3e03, type: 3}
 --- !u!1 &5530064448643138774
 GameObject:
   m_ObjectHideFlags: 0

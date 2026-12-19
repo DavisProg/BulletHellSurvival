@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 697544307122657898}
   - component: {fileID: 5452206535400570624}
   m_Layer: 0
-  m_Name: XP
+  m_Name: XP_Small
   m_TagString: Pickup
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -36,7 +36,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &7941145783310748179
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -93,6 +93,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!114 &697544307122657898
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -105,6 +106,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a829a367448bab441b4ab9e08fc6e56d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
+  time: 0
+  xpAmount: 1
+  soundFX:
+  - {fileID: 8300000, guid: 518f4a9415ee51943b612d87390abeb6, type: 3}
+  - {fileID: 8300000, guid: e327479444ce30e4b97f841534e4b930, type: 3}
+  - {fileID: 8300000, guid: 33ca00856ab2c684fadce8e6aa46daa8, type: 3}
+  - {fileID: 8300000, guid: 8d6f74ac76bec9540a2b29f088e8d421, type: 3}
+  - {fileID: 8300000, guid: 7f99a50e4cbba3d4c8a22996dccdab42, type: 3}
 --- !u!61 &5452206535400570624
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -139,7 +148,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.00000011920929, y: 0.0013372898}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -149,5 +158,5 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.20294213, y: 0.20026684}
   m_EdgeRadius: 0

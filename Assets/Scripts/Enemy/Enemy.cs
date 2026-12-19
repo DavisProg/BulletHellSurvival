@@ -9,7 +9,7 @@ public abstract class Enemy : MonoBehaviour
     [SerializeField] protected float separationStrength = 2f;
     [SerializeField] protected float seperationWeight = 0.5f;
 
-    [SerializeField] GameObject xp;
+    [SerializeField] PickupData[] xpList;
     bool canMove = true;
     protected Rigidbody2D rb;
     protected Vector2 moveDirection;
@@ -26,7 +26,17 @@ public abstract class Enemy : MonoBehaviour
 
     void die(BaseSpell source)
     {
-        Instantiate(xp, transform.position, Quaternion.identity);
+        float chosenNum = UnityEngine.Random.Range(1, 101);
+        GameObject chosenObj = null;
+        foreach(PickupData data in xpList)
+        {
+            if(chosenNum <= data.maxNum)
+            {
+                chosenObj = data.pickupObj;
+                break;
+            }
+        }
+        Instantiate(chosenObj, transform.position, Quaternion.identity);
         Debug.Log("Died from " + source);
         onDeath?.Invoke(this, source);
         if(deathSoundFX.Length > 0)

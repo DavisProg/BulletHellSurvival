@@ -2645,7 +2645,11 @@ MonoBehaviour:
   separationDistance: 0.22
   separationStrength: 0.3
   seperationWeight: 0.3
-  xp: {fileID: 9199239139621321797, guid: 235a39f34490f93489bbfee4179efdec, type: 3}
+  xpList:
+  - pickupObj: {fileID: 9199239139621321797, guid: f898478c44a53d84cadf491a449519b6, type: 3}
+    maxNum: 90
+  - pickupObj: {fileID: 9199239139621321797, guid: 7bd2b69159f7b94478e5c479aede0683, type: 3}
+    maxNum: 100
   health: 2
   damageDisplay: {fileID: 8265365144937469105, guid: a66e068043699004a96347d9e6196e48, type: 3}
   isRegisteredForDeath: 0

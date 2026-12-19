@@ -24,6 +24,5 @@ public class StatusController : MonoBehaviour
             animator.speed = 1;
         }
         Destroy(createdFreezeObj);
-
     }
 }
