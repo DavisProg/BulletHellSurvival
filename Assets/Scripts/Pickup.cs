@@ -14,7 +14,7 @@ public class Pickup : MonoBehaviour
         {
             if(soundFX.Length > 0)
             {
-                SoundFXManager.instance.playSoundEffect(soundFX, transform, volume, 1f);
+                SoundFXManager.instance.PlaySoundEffect(soundFX, transform, volume, 1f, true);
             }
             if (collision.TryGetComponent(out Player component))
 	        {

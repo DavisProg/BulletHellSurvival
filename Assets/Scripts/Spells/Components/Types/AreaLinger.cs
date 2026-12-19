@@ -21,7 +21,7 @@ public class AreaLinger : MonoBehaviour
         col.enabled = false;
         if(soundFX.Length > 0)
         {
-            SoundFXManager.instance.playSoundEffect(soundFX, transform, 1f);
+            SoundFXManager.instance.PlaySoundEffect(soundFX, transform, 1f, 1f);
         }
     }
 

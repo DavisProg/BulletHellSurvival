@@ -46,7 +46,7 @@ public class Projectile : MonoBehaviour
         col.enabled = false;
         if(soundFX.Length > 0)
         {
-            SoundFXManager.instance.playSoundEffect(soundFX, transform, volume, pitch);
+            SoundFXManager.instance.PlaySoundEffect(soundFX, transform, volume, pitch);
         }
         if(transform.Find("EmissionParticles") != null)
         {

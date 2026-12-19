@@ -23,7 +23,7 @@ public class Beam : MonoBehaviour
         col.enabled = false;
         if(soundFX.Length > 0)
         {
-            SoundFXManager.instance.playSoundEffect(soundFX, transform, volume, pitch);
+            SoundFXManager.instance.PlaySoundEffect(soundFX, transform, volume, pitch);
         }
         spriteRenderer = GetComponent<SpriteRenderer>();
     }

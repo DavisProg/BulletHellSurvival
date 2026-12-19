@@ -17,7 +17,7 @@ public class Splash : MonoBehaviour
         animator = GetComponent<Animator>();
         if(soundFX.Length > 0)
         {
-            SoundFXManager.instance.playSoundEffect(soundFX, transform, 1f, pitch);
+            SoundFXManager.instance.PlaySoundEffect(soundFX, transform, 1f, pitch);
         }
     }
 

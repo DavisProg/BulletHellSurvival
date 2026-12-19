@@ -42,7 +42,7 @@ public abstract class Enemy : MonoBehaviour
         if(deathSoundFX.Length > 0)
         {
             float pitch = UnityEngine.Random.Range(minPitch, maxPitch);
-            SoundFXManager.instance.playSoundEffect(deathSoundFX, transform, 1f, pitch);
+            SoundFXManager.instance.PlaySoundEffect(deathSoundFX, transform, 1f, pitch, true);
         }
         Destroy(gameObject);
     }
@@ -53,7 +53,7 @@ public abstract class Enemy : MonoBehaviour
         Debug.Log("Took damage from " + source);
         if(damageSoundFX.Length > 0)
         {
-            SoundFXManager.instance.playSoundEffect(damageSoundFX, transform, 1f, 1f);
+            SoundFXManager.instance.PlaySoundEffect(damageSoundFX, transform, 1f, 1f);
         }
         if (!isRegisteredForDeath)
         {
