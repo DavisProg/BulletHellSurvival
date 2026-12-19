@@ -18,7 +18,7 @@ public class Pickup : MonoBehaviour
             }
             if (collision.TryGetComponent(out Player component))
 	        {
-		        component.increaseXP(1);
+		        component.increaseXP(xpAmount);
 	        }
              Destroy(gameObject);
         }

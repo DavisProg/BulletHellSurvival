@@ -6,6 +6,7 @@ public class StatusController : MonoBehaviour
 {
     [SerializeField] GameObject freezeObj;
     private Animator animator;
+    bool frozen = false;
     void Start()
     {
         animator = gameObject.GetComponent<Animator>();
@@ -13,6 +14,10 @@ public class StatusController : MonoBehaviour
 
     public IEnumerator Freeze(float duration)
     {
+        if (!frozen)
+        {
+        
+        frozen = true;
         if (animator)
         {
             animator.speed = 0;
@@ -23,6 +28,8 @@ public class StatusController : MonoBehaviour
         {
             animator.speed = 1;
         }
+        frozen = false;
         Destroy(createdFreezeObj);
+        }
     }
 }
