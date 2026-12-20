@@ -178309,7 +178309,7 @@ MonoBehaviour:
   size: 1
   speed: 7
   pierce: 1
-  slowPercentage: 35
+  slowPercentage: 100
   slowDuration: 1
   amount: 3
   projectileLifeTime: 5
@@ -178336,7 +178336,7 @@ MonoBehaviour:
   secondPathName: Social Distancing
   secondPathDescription: Increases range of activation
   addToSpellsKnown: 1
-  explosionPrefab: {fileID: 467577717174556695, guid: 9158889a6c61cff4cb05db6bd8e99344, type: 3}
+  explosionPrefab: {fileID: 467577717174556695, guid: 2579f9152843ba643808ef0e379f6666, type: 3}
   enemyLayer:
     serializedVersion: 2
     m_Bits: 8
