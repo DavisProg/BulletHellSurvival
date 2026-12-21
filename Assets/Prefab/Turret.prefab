@@ -15,9 +15,9 @@ GameObject:
   - component: {fileID: 4817306747869202921}
   - component: {fileID: 987522494467944647}
   - component: {fileID: 1487260229103129968}
-  m_Layer: 3
+  m_Layer: 0
   m_Name: Turret
-  m_TagString: Enemy
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -39,7 +39,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &4869713852994589501
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -96,6 +96,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!61 &747525774791679441
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -133,7 +134,7 @@ BoxCollider2D:
   m_Offset: {x: 0.052018642, y: 0.986452}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.47368422, y: 0}
+    pivot: {x: 0.47368422, y: 0.5}
     oldSize: {x: 1.1875, y: 2}
     newSize: {x: 0.8125, y: 0.5}
     adaptiveTilingThreshold: 0.5

@@ -88,7 +88,7 @@ public class Player : MonoBehaviour
         displayHealth();
         nextLevelUp = levelRequirements[level - 1];
         GetComponent<PlayerDamageKnockback>().enable();
-        GetComponent<MagicMissile>().enable();
+        //GetComponent<MagicMissile>().enable();
         rb = GetComponent<Rigidbody2D>();
     }
 

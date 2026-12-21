@@ -2,7 +2,12 @@ fileFormatVersion: 2
 guid: 8fd6dd174b4219c409d8b6575dc35cf6
 ScriptedImporter:
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: Mushroom_walk_Clip
+    second: {fileID: 7400000, guid: 6d874e55691cbd0488474ca6dbc44704, type: 2}
   serializedVersion: 2
   userData: 
   assetBundleName: 
@@ -103,7 +108,7 @@ ScriptedImporter:
     addShadowCasters: 0
     generateIndividualEvents: 1
     generateSpriteAtlas: 1
-  platformSettingsDirtyTick: 639330425964057190
+  platformSettingsDirtyTick: 639334026488003648
   singleSpriteImportData:
   - name: 
     originalName: 

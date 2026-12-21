@@ -90,7 +90,7 @@ SpriteRenderer:
   m_SortingLayer: 3
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -4256956664362993957, guid: 8fd6dd174b4219c409d8b6575dc35cf6, type: 3}
+  m_Sprite: {fileID: 163119408591908140, guid: 27e83f48c04257048a0fc60a6b815b9a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -138,8 +138,8 @@ BoxCollider2D:
   m_Offset: {x: 0.035196543, y: -0.36304712}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.625, y: 1}
+    pivot: {x: 0.5, y: 0.7777778}
+    oldSize: {x: 0.625, y: 0.5625}
     newSize: {x: 0.8125, y: 0.5}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -229,7 +229,7 @@ Animator:
   m_GameObject: {fileID: 1774154210496172125}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8d004de91d81b70458b212d6894f40e2, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -313,7 +313,7 @@ MonoBehaviour:
   maxPitch: 1.8
   detectionRange: 5
   enemyProjectile: {fileID: 6584298158503895278, guid: 8bc775f40572fef4b9b72bc1cc11d937, type: 3}
-  attackInterval: 1
+  attackInterval: 3
   projectileSpeed: 5
   projectileSize: 1
 --- !u!114 &-5012635410849830476
