@@ -32,5 +32,13 @@ public class Pulse : BaseSpell
         range = 5;
         defineCast();
     }
+        protected override void updateDescription()
+    {
+        spellStatDescription = 
+        "Cooldown: " + cooldown + "\n" +
+        "Range: " + range + "\n" +
+        "Strength: " + strength + "\n";
+        
+    }
 }
 

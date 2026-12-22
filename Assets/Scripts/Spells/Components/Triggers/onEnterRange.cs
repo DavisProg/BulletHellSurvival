@@ -1,13 +1,15 @@
 using UnityEngine;
 using System;
 using System.Collections;
+using UnityEngine.InputSystem.Controls;
+using UnityEngine.AI;
 
 public class onEnterRange : ITrigger
 {
     public event Action Triggered;
     private MonoBehaviour owner;
     public float cooldown { get; set; }
-    public float elapsedTime { get; set; }
+    public float elapsedTime { get; set; } = 0f;
     Transform caster;
     private Coroutine routine;
     float range;
@@ -51,7 +53,17 @@ public class onEnterRange : ITrigger
                 {
                     Debug.Log($"onEnterRange detected {arr[0].gameObject.name}");
                     Triggered?.Invoke();
-                    yield return new WaitForSeconds(cooldown);
+                    while (true)
+                    {
+                        Debug.Log("Elapsed Time: " + elapsedTime + " Cooldown: " + cooldown);
+                        elapsedTime += Time.deltaTime;
+                        if(elapsedTime >= cooldown)
+                        {
+                            elapsedTime = 0f;
+                            break;
+                        }
+                        yield return null;
+                    }
                     break;
                 }
             }

@@ -10,6 +10,7 @@ public abstract class BaseSpell : MonoBehaviour
     public Sprite spellIcon;
     public string spellName;
     public string spellDescription;
+    public string spellStatDescription;
     public string firstPathName, firstPathDescription, secondPathName, secondPathDescription;
     [SerializeField] bool addToSpellsKnown = true;
     Dictionary<FieldInfo, object> startingValues = new();
@@ -108,8 +109,13 @@ public abstract class BaseSpell : MonoBehaviour
             entry.Key.SetValue(this, entry.Value);
         }
         defineCast();
+        updateDescription();
     }
     public virtual void defineCast() { }
+    protected virtual void updateDescription()
+    {
+        spellStatDescription = "Spell info";
+    }
     public virtual void firstPathEnable(){}
     public virtual void secondPathEnable(){}
 }

@@ -10,6 +10,7 @@ public class SpellCraftingScreen : MonoBehaviour
 SpellCraftingManager craftingManager;
 [SerializeField] GameObject spellBlockPrefab;
 [SerializeField] GameObject spellBlockParent;
+[SerializeField] CustomCursor customCursor;
 [SerializeField] private Sprite defaultSlot;
 List<GameObject> spellBlockList = new List<GameObject>();
 [SerializeField] Player player;
@@ -52,6 +53,7 @@ List<GameObject> spellBlockList = new List<GameObject>();
                     Destroy(spell);
                 }
             }
+            customCursor.SpellInfoHide();
             Time.timeScale = 1;
         }
     }
@@ -75,12 +77,24 @@ List<GameObject> spellBlockList = new List<GameObject>();
 
         EventTrigger trigger = spellObj.GetComponent<EventTrigger>();
         EventTrigger.Entry entry = new EventTrigger.Entry();
+        EventTrigger.Entry entry2 = new EventTrigger.Entry();
+        EventTrigger.Entry entry3 = new EventTrigger.Entry();
         entry.eventID = EventTriggerType.PointerDown;
+        entry2.eventID = EventTriggerType.PointerEnter;
+        entry3.eventID = EventTriggerType.PointerExit;
 
         entry.callback.AddListener(
             (eventData) => craftingManager.OnMouseDownSpell(spellBlock)
         );
+        entry2.callback.AddListener(
+            (eventData) => customCursor.SpellInfoShow(spellBlock)
+        );
+        entry3.callback.AddListener(
+            (eventData) => customCursor.SpellInfoHide()
+        );
 
         trigger.triggers.Add(entry);
+        trigger.triggers.Add(entry2);
+        trigger.triggers.Add(entry3);
     }
 }

@@ -14,6 +14,7 @@ public class MagicMissile : BaseSpell
     {
         defineCast();
         defineStartingValues();
+        updateDescription();
         setTrigger(new onLoop(this, cooldown));
     }
     public override void defineCast()
@@ -35,10 +36,22 @@ public class MagicMissile : BaseSpell
     {
         damage = 3;
         defineCast();
+        updateDescription();
     }
     public override void secondPathEnable()
     {
         missileAmount = 3;
         defineCast();
+        updateDescription();
+    }
+    protected override void updateDescription()
+    {
+        spellStatDescription = 
+        "Damage: " + damage + "\n" +
+        "Cooldown: " + cooldown + "\n" +
+        "Range: " + range + "\n" +
+        "Quantity: " + missileAmount + "\n" +
+        "Speed: " + speed;  
+        
     }
 }

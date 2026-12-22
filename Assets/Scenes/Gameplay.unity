@@ -561,6 +561,41 @@ MonoBehaviour:
   max: 0
   current: 0
   mask: {fileID: 611509037}
+--- !u!1 &39093206
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 39093207}
+  m_Layer: 5
+  m_Name: SpellInfoMousePivot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &39093207
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 39093206}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1325019441}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 107.629974, y: 66.93503}
+  m_SizeDelta: {x: 0.1896, y: 0.6193}
+  m_Pivot: {x: 1, y: 0}
 --- !u!1 &57844441
 GameObject:
   m_ObjectHideFlags: 0
@@ -6560,6 +6595,143 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 597531955}
+  m_CullTransparentMesh: 1
+--- !u!1 &607068729
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 607068730}
+  - component: {fileID: 607068732}
+  - component: {fileID: 607068731}
+  m_Layer: 5
+  m_Name: Text (TMP) (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &607068730
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 607068729}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1533626811}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &607068731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 607068729}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: Spell Name
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 23d4c1fb5f3d4904c9c21b2ffe743410, type: 2}
+  m_sharedMaterial: {fileID: 5013853286836162900, guid: 23d4c1fb5f3d4904c9c21b2ffe743410, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 10
+  m_fontSizeBase: 10
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 1
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 2
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656bu
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 10, y: 0, z: 10, w: 3}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &607068732
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 607068729}
   m_CullTransparentMesh: 1
 --- !u!1 &608116938
 GameObject:
@@ -171062,6 +171234,151 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!1 &936261347
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 936261348}
+  - component: {fileID: 936261350}
+  - component: {fileID: 936261349}
+  m_Layer: 5
+  m_Name: Text (TMP)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &936261348
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 936261347}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1533626811}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &936261349
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 936261347}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 'Damage: 0
+
+    Range: 0
+
+    Blah: 0
+
+    Damage PEr Interval:
+
+'
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 23d4c1fb5f3d4904c9c21b2ffe743410, type: 2}
+  m_sharedMaterial: {fileID: 5013853286836162900, guid: 23d4c1fb5f3d4904c9c21b2ffe743410, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4279898917
+  m_fontColor: {r: 0.14509805, g: 0.07450981, b: 0.101960786, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 8
+  m_fontSizeBase: 8
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 1
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 2
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656bu
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0.79914856, z: 0.85150146, w: 8.846298}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &936261350
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 936261347}
+  m_CullTransparentMesh: 1
 --- !u!1 &954858736
 GameObject:
   m_ObjectHideFlags: 0
@@ -173775,7 +174092,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1325019441
 RectTransform:
   m_ObjectHideFlags: 0
@@ -173791,6 +174108,8 @@ RectTransform:
   - {fileID: 1454192751}
   - {fileID: 1597314403}
   - {fileID: 1709481572}
+  - {fileID: 1533626811}
+  - {fileID: 39093207}
   - {fileID: 1875700890}
   m_Father: {fileID: 2021411111}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -175855,6 +176174,125 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1525894426}
+  m_CullTransparentMesh: 1
+--- !u!1 &1533626810
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1533626811}
+  - component: {fileID: 1533626815}
+  - component: {fileID: 1533626814}
+  - component: {fileID: 1533626813}
+  - component: {fileID: 1533626812}
+  m_Layer: 5
+  m_Name: SpellInfo
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1533626811
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1533626810}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 607068730}
+  - {fileID: 936261348}
+  m_Father: {fileID: 1325019441}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -148.37003, y: 210.93501}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 1, y: 0}
+--- !u!114 &1533626812
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1533626810}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3245ec927659c4140ac4f8d17403cc18, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.ContentSizeFitter
+  m_HorizontalFit: 2
+  m_VerticalFit: 2
+--- !u!114 &1533626813
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1533626810}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59f8146938fff824cb5fd77236b75775, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.VerticalLayoutGroup
+  m_Padding:
+    m_Left: 3
+    m_Right: 0
+    m_Top: 5
+    m_Bottom: 0
+  m_ChildAlignment: 0
+  m_Spacing: 0
+  m_ChildForceExpandWidth: 1
+  m_ChildForceExpandHeight: 1
+  m_ChildControlWidth: 1
+  m_ChildControlHeight: 1
+  m_ChildScaleWidth: 0
+  m_ChildScaleHeight: 0
+  m_ReverseArrangement: 0
+--- !u!114 &1533626814
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1533626810}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 4922583998950297054, guid: 92373796235876d4a878c8d143551224, type: 3}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1533626815
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1533626810}
   m_CullTransparentMesh: 1
 --- !u!1 &1535331151
 GameObject:
@@ -178029,6 +178467,7 @@ MonoBehaviour:
   spellIcon: {fileID: 2382995276365238260, guid: 4cd033665c731f1499369a9c519bcd2a, type: 3}
   spellName: Energy Explosion
   spellDescription: Unleash a small explosion of pure energy in a random location
+  spellStatDescription: 
   firstPathName: Increased Damage
   firstPathDescription: Increase damage to 5
   secondPathName: Decreased cooldown
@@ -178058,6 +178497,7 @@ MonoBehaviour:
   spellIcon: {fileID: 3539708246896572786, guid: a563bbb3570ebca4c93790be72899593, type: 3}
   spellName: Poison Dart
   spellDescription: Throw a poisoned dart dealing damage over time
+  spellStatDescription: 
   firstPathName: Increased damage
   firstPathDescription: Increase total damage to 10
   secondPathName: Increased Pierce
@@ -178093,6 +178533,7 @@ MonoBehaviour:
   spellIcon: {fileID: 6615574979551437053, guid: d4df31de7595c944da0eb32c1e601abb, type: 3}
   spellName: Magic Orb
   spellDescription: Create a slow moving magical orb dealing high damage
+  spellStatDescription: 
   firstPathName: Increased Damage
   firstPathDescription: Increase damage to 10
   secondPathName: Increased Speed
@@ -178126,6 +178567,7 @@ MonoBehaviour:
   spellIcon: {fileID: 8686965604848408839, guid: e7d31cb6ceb85b14999fecab236dde96, type: 3}
   spellName: Magic Missile
   spellDescription: Weak, but quick firing darts of pure magic.
+  spellStatDescription: 
   firstPathName: Increased Damage
   firstPathDescription: Increase damage to 3
   secondPathName: Increased Missile Count
@@ -178200,6 +178642,7 @@ MonoBehaviour:
   spellIcon: {fileID: 0}
   spellName: 
   spellDescription: 
+  spellStatDescription: 
   firstPathName: 
   firstPathDescription: 
   secondPathName: 
@@ -178230,6 +178673,7 @@ MonoBehaviour:
   spellIcon: {fileID: 3683501341025058369, guid: 6410fcd3d91868e44b9c4e357a1a64dd, type: 3}
   spellName: Eye Ray
   spellDescription: Fire a long beam from your eye dealing moderate amount of damage.
+  spellStatDescription: 
   firstPathName: Dual Eyes
   firstPathDescription: Create 2 Eye Beams instead of 1
   secondPathName: Potent Energy
@@ -178262,6 +178706,7 @@ MonoBehaviour:
   spellIcon: {fileID: -8309186502313713784, guid: eb92a12e58c2a8945a4f79847fe65f8f, type: 3}
   spellName: Fireball
   spellDescription: Fire a fireball that explodes on contact dealing large amount of damage
+  spellStatDescription: 
   firstPathName: Scorching Flames
   firstPathDescription: Increase the damage of the explosion to 30
   secondPathName: Destructive Nature
@@ -178296,6 +178741,7 @@ MonoBehaviour:
   spellIcon: {fileID: 6092322570101477529, guid: b98faf0d4519c0a468192e36dc9dde1f, type: 3}
   spellName: Snowballs
   spellDescription: Throw snowballs at nearby enemies deling low damage, but also slowing them down
+  spellStatDescription: 
   firstPathName: Volley!
   firstPathDescription: Increases projectile count to 5
   secondPathName: Chils
@@ -178331,6 +178777,7 @@ MonoBehaviour:
   spellIcon: {fileID: -2600438884717832431, guid: c4f92d2d396b0204daa0187cf3b772eb, type: 3}
   spellName: Pulse
   spellDescription: Knockback enemies that get too close
+  spellStatDescription: 
   firstPathName: Shove
   firstPathDescription: Increases strength considerably
   secondPathName: Social Distancing
@@ -178361,6 +178808,7 @@ MonoBehaviour:
   spellIcon: {fileID: -4444424855515611798, guid: 937e33f4d68f452428f96ca05ec3907a, type: 3}
   spellName: Lava
   spellDescription: Create an area in which enemies get injured while they remain inside.
+  spellStatDescription: 
   firstPathName: Hotter Than Hot
   firstPathDescription: Increases damage to 15 damage per tick
   secondPathName: Eruption
@@ -178392,6 +178840,7 @@ MonoBehaviour:
   spellIcon: {fileID: 2700299273534751474, guid: 1c5c74bbdb6ec0f419a799048daaf980, type: 3}
   spellName: Turret
   spellDescription: Summon a turret that shoots a large amount of projectiles at nearby enemies
+  spellStatDescription: 
   firstPathName: Machine Gun
   firstPathDescription: Double the fire rate on your turret
   secondPathName: Twins
@@ -178420,6 +178869,7 @@ MonoBehaviour:
   spellIcon: {fileID: 7388670789782328744, guid: 95d81a606e8a95e448b5d062aa0fcd65, type: 3}
   spellName: Geobrah
   spellDescription: Have a little companion that protects you from harm! IF enemies get too close Geobrah will punch them
+  spellStatDescription: 
   firstPathName: Guardian
   firstPathDescription: Increase the range of Geobrah's activation
   secondPathName: Extra Pair of Hands
@@ -178453,6 +178903,7 @@ MonoBehaviour:
   spellIcon: {fileID: -9198727197668600086, guid: bed638e6f18f7754189ec42c8f1d4876, type: 3}
   spellName: Black Hole
   spellDescription: Large area that pulls enemies in and damages them while theyre inside
+  spellStatDescription: 
   firstPathName: Super Massive Blackhole
   firstPathDescription: Increases the damage and speed of your black holes
   secondPathName: Black Hole Sun
@@ -178487,6 +178938,7 @@ MonoBehaviour:
   spellIcon: {fileID: 6211236889780218577, guid: d8dd3a01311f553419380a1c0d72ae67, type: 3}
   spellName: Fireworks
   spellDescription: Create a rocket that explodes into additional rockets!
+  spellStatDescription: 
   firstPathName: New Years Celebration
   firstPathDescription: Increase split off amount and damage
   secondPathName: After Burn
@@ -178522,6 +178974,7 @@ MonoBehaviour:
   spellIcon: {fileID: -6542641648370038683, guid: 8df3e6c609eff3949b007f44d9278228, type: 3}
   spellName: Tank
   spellDescription: Summon a tank that shoots explosive shells at enemies
+  spellStatDescription: 
   firstPathName: Invasion
   firstPathDescription: Have up to 4 tanks at a time
   secondPathName: Armageddon
@@ -178550,6 +179003,7 @@ MonoBehaviour:
   spellIcon: {fileID: -3530005942709035417, guid: d1a24dfcf82e84d419117745464f091d, type: 3}
   spellName: Freeze Ray
   spellDescription: Large and wide beam that freezes enemies that touch it
+  spellStatDescription: 
   firstPathName: Ice Age
   firstPathDescription: Increase the width of your beam dramatically
   secondPathName: Deep Freeze
@@ -179417,6 +179871,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CustomCursor
   currentObject: {fileID: 0}
+  spellInfoBubble: {fileID: 39093206}
 --- !u!222 &1875700889
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -179432,17 +179887,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1875700886}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1325019441}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1.1192, y: -39.8872}
-  m_SizeDelta: {x: 34.2374, y: 34.2374}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1880933873
 GameObject:
@@ -181129,6 +181584,7 @@ MonoBehaviour:
   spellCraftingScreen: {fileID: 1325019440}
   spellBlockPrefab: {fileID: 7713509764566533395, guid: cb664cd3074590c48bbb4d95eceff320, type: 3}
   spellBlockParent: {fileID: 95480366}
+  customCursor: {fileID: 1875700888}
   defaultSlot: {fileID: -2931758496153373174, guid: 7457a68262183ae4e9038c2843cc8fdf, type: 3}
   player: {fileID: 1725769603}
 --- !u!114 &2021411117

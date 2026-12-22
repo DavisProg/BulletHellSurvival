@@ -2640,8 +2640,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe69e775285ab2c42bb40a9906c1d227, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NormalEnemy
-  speed: 1.6
-  maxSpeed: 1.6
+  speed: 2.2
+  maxSpeed: 2.2
   separationDistance: 0.22
   separationStrength: 0.3
   seperationWeight: 0.3

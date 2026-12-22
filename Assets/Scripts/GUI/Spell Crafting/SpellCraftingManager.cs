@@ -73,7 +73,7 @@ public class SpellCraftingManager : MonoBehaviour
             }
             currentSpell = spell;
             cursor.gameObject.SetActive(true);
-            currentSpell.transform.SetParent(gameObject.transform);
+            currentSpell.transform.SetParent(gameObject.transform.Find("SpellBlockGroup"));
             cursor.currentObject = currentSpell.gameObject;
         }
     }
