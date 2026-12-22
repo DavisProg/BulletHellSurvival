@@ -111,6 +111,17 @@ public abstract class BaseSpell : MonoBehaviour
         defineCast();
         updateDescription();
     }
+    protected T GetStartingValue<T>(string fieldName)
+    {
+        foreach (var entry in startingValues)
+        {
+            if (entry.Key.Name == fieldName)
+            {
+                return (T)entry.Value;
+            }
+        }
+        throw new KeyNotFoundException("Not Found");
+    }
     public virtual void defineCast() { }
     protected virtual void updateDescription()
     {

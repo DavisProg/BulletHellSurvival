@@ -20,5 +20,17 @@ public class TankMissiles : TurretMissile
             }
         );
         setTrigger(new onLoop(this, newCooldown));
+        updateDescription();
+    }
+    protected override void updateDescription()
+    {
+        spellStatDescription =
+        "Damage: " + damage + "\n" +
+        "Cooldown: " + newCooldown + "\n" +
+        "Range: " + range + "\n" +
+        "Targets: " + missileAmount + "\n" +
+        "Size: " + explosionSize + "\n" +
+        "Speed: " + speed + "\n" +
+        "Pierce: " + pierce;
     }
 }

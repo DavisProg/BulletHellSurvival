@@ -13,7 +13,9 @@ public class FreezeRay : BaseSpell
 
     void Awake()
     {
+        defineStartingValues();
         defineCast();
+        updateDescription();
         setTrigger(new onLoop(this, cooldown));
     }
     public override void defineCast()
@@ -35,10 +37,24 @@ public class FreezeRay : BaseSpell
     {
         width = 10;
         defineCast();
+        updateDescription();
     }
     public override void secondPathEnable()
     {
         slowDuration = 10;
         defineCast();
+        updateDescription();
+    }
+    protected override void updateDescription()
+    {
+        spellStatDescription =
+        "Damage: " + damage + " (" + GetStartingValue<float>(nameof(damage)) + ")\n" +
+        "Cooldown: " + cooldown + " (" + GetStartingValue<float>(nameof(cooldown)) + ")\n" +
+        "Range: " + range + " (" + GetStartingValue<float>(nameof(range)) + ")\n" +
+        "Targets: " + amount + " (" + GetStartingValue<int>(nameof(amount)) + ")\n" +
+        "Slow: 100% for " + slowDuration + "s (" + GetStartingValue<float>(nameof(slowDuration)) + "s)\n" +
+        "Width: " + width + " (" + GetStartingValue<float>(nameof(width)) + ")\n" +
+        "Height: " + height + " (" + GetStartingValue<float>(nameof(height)) + ")\n" +
+        "Duration: " + duration + " (" + GetStartingValue<float>(nameof(duration)) + ")";
     }
 }

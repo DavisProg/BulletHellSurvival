@@ -27,5 +27,16 @@ public class TurretMissile : BaseSpell
             }
         );
         setTrigger(new onLoop(this, newCooldown));
+        updateDescription();
+    }
+    protected override void updateDescription()
+    {
+        spellStatDescription =
+        "Damage: " + damage + "\n" +
+        "Cooldown: " + newCooldown + "\n" +
+        "Range: " + range + "\n" +
+        "Targets: " + missileAmount + "\n" +
+        "Speed: " + speed + "\n" +
+        "Pierce: " + pierce;
     }
 }

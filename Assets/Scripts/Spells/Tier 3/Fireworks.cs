@@ -17,7 +17,9 @@ public class Fireworks : BaseSpell
 
     void Awake()
     {
+        defineStartingValues();
         defineCast();
+        updateDescription();
         setTrigger(new onLoop(this, cooldown));
     }
     public override void defineCast()
@@ -51,6 +53,7 @@ public class Fireworks : BaseSpell
         splitAmount = 8;
         cooldown = 4;
         defineCast();
+        updateDescription();
     }
     public override void secondPathEnable()
     {
@@ -76,5 +79,19 @@ public class Fireworks : BaseSpell
             projectileLifeTime,
             effectList.ToArray()
         );
+        updateDescription();
+    }
+    protected override void updateDescription()
+    {
+        spellStatDescription =
+        "Explosion damage: " + damage + " (" + GetStartingValue<float>(nameof(damage)) + ")\n" +
+        "Cooldown: " + cooldown + " (" + GetStartingValue<float>(nameof(cooldown)) + ")\n" +
+        "Range: " + range + " (" + GetStartingValue<float>(nameof(range)) + ")\n" +
+        "Split projectiles: " + splitAmount + " (" + GetStartingValue<int>(nameof(splitAmount)) + ")\n" +
+        "Speed: " + speed + " (" + GetStartingValue<float>(nameof(speed)) + ")\n" +
+        "Size: " + projectileSize + " (" + GetStartingValue<float>(nameof(projectileSize)) + ")\n" +
+        "Explosion size: " + explosionSize + " (" + GetStartingValue<float>(nameof(explosionSize)) + ")\n" +
+        "Split angle: " + deviationAngle + " (" + GetStartingValue<float>(nameof(deviationAngle)) + ")\n" +
+        "Second path adds 30 damage over time (5 per second)";
     }
 }

@@ -47,11 +47,11 @@ public class MagicMissile : BaseSpell
     protected override void updateDescription()
     {
         spellStatDescription = 
-        "Damage: " + damage + "\n" +
-        "Cooldown: " + cooldown + "\n" +
-        "Range: " + range + "\n" +
-        "Quantity: " + missileAmount + "\n" +
-        "Speed: " + speed;  
+        "Damage: " + damage + " (" + GetStartingValue<float>(nameof(damage)) + ") \n" + 
+        "Cooldown: " + cooldown + " (" + GetStartingValue<float>(nameof(cooldown)) + ") \n" + 
+        "Range: " + range + " (" + GetStartingValue<float>(nameof(range)) + ") \n" + 
+        "Quantity: " + missileAmount + " (" + GetStartingValue<int>(nameof(missileAmount)) + ") \n" + 
+        "Speed: " + speed + " (" + GetStartingValue<float>(nameof(speed)) + ")";
         
     }
 }

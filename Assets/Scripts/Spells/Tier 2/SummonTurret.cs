@@ -10,7 +10,9 @@ public class SummonTurret : BaseSpell
 
     void Awake()
     {
+        defineStartingValues();
         defineCast();
+        updateDescription();
         setTrigger(new onLoop(this, cooldown));
 
     }
@@ -54,11 +56,23 @@ public class SummonTurret : BaseSpell
     {
         interval = 0.25f;
         defineCast();
+        updateDescription();
     }
     public override void secondPathEnable()
     {
         cooldown = 4f;
         setTrigger(new onLoop(this, cooldown));
         defineCast();
+        updateDescription();
+    }
+    protected override void updateDescription()
+    {
+        spellStatDescription =
+        "Turret damage: " + damage + " (" + GetStartingValue<float>(nameof(damage)) + ")\n" +
+        "Cooldown: " + cooldown + " (" + GetStartingValue<float>(nameof(cooldown)) + ")\n" +
+        "Range: " + range + " (" + GetStartingValue<float>(nameof(range)) + ")\n" +
+        "Size: " + size + " (" + GetStartingValue<float>(nameof(size)) + ")\n" +
+        "Attack interval: " + interval + "s (" + GetStartingValue<float>(nameof(interval)) + "s)\n" +
+        "Turret duration: " + duration + "s (" + GetStartingValue<float>(nameof(duration)) + "s)";
     }
 }

@@ -14,7 +14,9 @@ public class BlackHole : BaseSpell
 
     void Awake()
     {
+        defineStartingValues();
         defineCast();
+        updateDescription();
         setTrigger(new onLoop(this, cooldown));
     }
     public override void defineCast()
@@ -36,9 +38,23 @@ public class BlackHole : BaseSpell
         speed = 4;
         damage = 60;
         defineCast();
+        updateDescription();
     }
     public override void secondPathEnable()
     {
         cooldown = 10;
+        updateDescription();
+    }
+    protected override void updateDescription()
+    {
+        spellStatDescription =
+        "Damage per tick: " + damage + " (" + GetStartingValue<float>(nameof(damage)) + ")\n" +
+        "Cooldown: " + cooldown + " (" + GetStartingValue<float>(nameof(cooldown)) + ")\n" +
+        "Range: " + range + " (" + GetStartingValue<float>(nameof(range)) + ")\n" +
+        "Size: " + size + " (" + GetStartingValue<float>(nameof(size)) + ")\n" +
+        "Duration: " + duration + "s (" + GetStartingValue<float>(nameof(duration)) + "s)\n" +
+        "Movement speed: " + speed + " (" + GetStartingValue<float>(nameof(speed)) + ")\n" +
+        "Pull strength: " + pullStrength + " (" + GetStartingValue<float>(nameof(pullStrength)) + ")\n" +
+        "Pull interval: " + pullInterval + "s (" + GetStartingValue<float>(nameof(pullInterval)) + "s)";
     }
 }

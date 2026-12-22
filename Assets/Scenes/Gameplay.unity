@@ -584,16 +584,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 39093206}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1533626811}
   m_Father: {fileID: 1325019441}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 107.629974, y: 66.93503}
+  m_AnchoredPosition: {x: 107.62996, y: 66.93503}
   m_SizeDelta: {x: 0.1896, y: 0.6193}
   m_Pivot: {x: 1, y: 0}
 --- !u!1 &57844441
@@ -173257,6 +173258,41 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!1 &1226875672
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1226875673}
+  m_Layer: 5
+  m_Name: SpellBlockGroup
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1226875673
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1226875672}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1325019441}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 131.63367, y: -1.8000183}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1233393256
 GameObject:
   m_ObjectHideFlags: 0
@@ -174108,9 +174144,9 @@ RectTransform:
   - {fileID: 1454192751}
   - {fileID: 1597314403}
   - {fileID: 1709481572}
-  - {fileID: 1533626811}
-  - {fileID: 39093207}
   - {fileID: 1875700890}
+  - {fileID: 1226875673}
+  - {fileID: 39093207}
   m_Father: {fileID: 2021411111}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -176209,11 +176245,11 @@ RectTransform:
   m_Children:
   - {fileID: 607068730}
   - {fileID: 936261348}
-  m_Father: {fileID: 1325019441}
+  m_Father: {fileID: 39093207}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -148.37003, y: 210.93501}
+  m_AnchoredPosition: {x: -0.000015258789, y: -0.000030517578}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 1, y: 0}
 --- !u!114 &1533626812
@@ -181478,7 +181514,6 @@ RectTransform:
   - {fileID: 1168660075}
   - {fileID: 19241307}
   - {fileID: 631126120}
-  - {fileID: 1325019441}
   - {fileID: 1683037107}
   - {fileID: 431025585}
   - {fileID: 1890368533}
@@ -181486,6 +181521,7 @@ RectTransform:
   - {fileID: 1369354724}
   - {fileID: 967140320}
   - {fileID: 1298822133}
+  - {fileID: 1325019441}
   m_Father: {fileID: 519420032}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}

@@ -12,7 +12,9 @@ public class EyeRay : BaseSpell
 
     void Awake()
     {
+        defineStartingValues();
         defineCast();
+        updateDescription();
         setTrigger(new onLoop(this, cooldown));
     }
     public override void defineCast()
@@ -33,10 +35,23 @@ public class EyeRay : BaseSpell
     {
         amount = 2;
         defineCast();
+        updateDescription();
     }
     public override void secondPathEnable()
     {
         damage = 5;
         defineCast();
+        updateDescription();
+    }
+    protected override void updateDescription()
+    {
+        spellStatDescription =
+        "Damage: " + damage + " (" + GetStartingValue<float>(nameof(damage)) + ")\n" +
+        "Cooldown: " + cooldown + " (" + GetStartingValue<float>(nameof(cooldown)) + ")\n" +
+        "Range: " + range + " (" + GetStartingValue<float>(nameof(range)) + ")\n" +
+        "Targets: " + amount + " (" + GetStartingValue<int>(nameof(amount)) + ")\n" +
+        "Width: " + width + " (" + GetStartingValue<float>(nameof(width)) + ")\n" +
+        "Height: " + height + " (" + GetStartingValue<float>(nameof(height)) + ")\n" +
+        "Duration: " + duration + " (" + GetStartingValue<float>(nameof(duration)) + ")";
     }
 }

@@ -12,7 +12,9 @@ public class Lava : BaseSpell
 
     void Awake()
     {
+        defineStartingValues();
         defineCast();
+        updateDescription();
         setTrigger(new onLoop(this, cooldown));
     }
     public override void defineCast()
@@ -32,6 +34,7 @@ public class Lava : BaseSpell
     {
         damage = 15;
         defineCast();
+        updateDescription();
     }
     public override void secondPathEnable()
     {
@@ -46,5 +49,17 @@ public class Lava : BaseSpell
             }
         );
         cooldown = 7;
+        updateDescription();
+    }
+    protected override void updateDescription()
+    {
+        spellStatDescription =
+        "Damage per tick: " + damage + " (" + GetStartingValue<float>(nameof(damage)) + ")\n" +
+        "Cooldown: " + cooldown + " (" + GetStartingValue<float>(nameof(cooldown)) + ")\n" +
+        "Range: " + range + " (" + GetStartingValue<float>(nameof(range)) + ")\n" +
+        "Size: " + size + " (" + GetStartingValue<float>(nameof(size)) + ")\n" +
+        "Tick interval: " + interval + "s (" + GetStartingValue<float>(nameof(interval)) + "s)\n" +
+        "Duration: " + duration + "s (" + GetStartingValue<float>(nameof(duration)) + "s)\n" +
+        "Slow: 25% on second path";
     }
 }

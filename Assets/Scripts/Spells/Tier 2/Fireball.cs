@@ -14,7 +14,9 @@ public class Fireball : BaseSpell
 
     void Awake()
     {
+        defineStartingValues();
         defineCast();
+        updateDescription();
         setTrigger(new onLoop(this, cooldown));
     }
     public override void defineCast()
@@ -36,10 +38,23 @@ public class Fireball : BaseSpell
     {
         damage = 30;
         defineCast();
+        updateDescription();
     }
     public override void secondPathEnable()
     {
         cooldown = 7;
         defineCast();
+        updateDescription();
+    }
+    protected override void updateDescription()
+    {
+        spellStatDescription =
+        "Explosion damage: " + damage + " (" + GetStartingValue<float>(nameof(damage)) + ")\n" +
+        "Cooldown: " + cooldown + " (" + GetStartingValue<float>(nameof(cooldown)) + ")\n" +
+        "Range: " + range + " (" + GetStartingValue<float>(nameof(range)) + ")\n" +
+        "Targets: " + amount + " (" + GetStartingValue<int>(nameof(amount)) + ")\n" +
+        "Speed: " + speed + " (" + GetStartingValue<float>(nameof(speed)) + ")\n" +
+        "Size: " + projectileSize + " (" + GetStartingValue<float>(nameof(projectileSize)) + ")\n" +
+        "Explosion size: " + explosionSize + " (" + GetStartingValue<float>(nameof(explosionSize)) + ")";
     }
 }
