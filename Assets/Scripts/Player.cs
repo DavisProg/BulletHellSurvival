@@ -13,6 +13,7 @@ public class Player : MonoBehaviour
     public int health = 3;
     [SerializeField] GameObject[] healthSlots;
     [SerializeField] Sprite emptyHealth, fullHealth;
+    [SerializeField] AudioClip[] damageSoundFx;
     private float iFramesTime = 0.5f;
 
     private bool canDamage = true;
@@ -62,9 +63,13 @@ public class Player : MonoBehaviour
         {
             PlayerDamaged?.Invoke();
             health -= damage;
+            if(damageSoundFx.Length > 0)
+            {
+                SoundFXManager.instance.PlaySoundEffect(damageSoundFx, transform, 1f, 1f, true);
+            }
             displayHealth();
             canDamage = false;
-            //GetComponent<Pulse>().quickCast();
+            StartCoroutine(DamageFlashAnimator.instance.AnimateDamage());
             camera.GetComponent<CameraShake>().startCameraShake();
             StartCoroutine(IFrames(iFramesTime));
             if (health <= 0)
@@ -88,7 +93,7 @@ public class Player : MonoBehaviour
         displayHealth();
         nextLevelUp = levelRequirements[level - 1];
         GetComponent<PlayerDamageKnockback>().enable();
-        //GetComponent<MagicMissile>().enable();
+        GetComponent<MagicMissile>().enable();
         rb = GetComponent<Rigidbody2D>();
     }
 
@@ -110,11 +115,6 @@ public class Player : MonoBehaviour
         }
 
         input.Normalize();
-
-        if (Input.GetKeyDown(KeyCode.P))
-        {
-            increaseXP(3);
-        }
     }
 
     private void FixedUpdate()

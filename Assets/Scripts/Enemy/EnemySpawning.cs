@@ -111,10 +111,7 @@ public class EnemySpawning : MonoBehaviour
     {
         startNewWave();
     }
-    void Update()
-    {
-        debugText.text = "Enemy count: " + enemyList.Count();
-    }
+
     private void OnDrawGizmosSelected()
 {
     Gizmos.DrawWireSphere(transform.position, radius);

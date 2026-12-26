@@ -76,6 +76,7 @@ Assets/Scripts/
    SpellCraftSlot.cs
   CustomCursor.cs
   DamageDisplay.cs
+  DamageFlashAnimator.cs
   DebugScreen.cs
   MainMenuManager.cs
   PauseMenuManager.cs
